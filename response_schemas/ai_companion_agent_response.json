@@ -1,0 +1,8 @@
+{
+  "agent_name": "AI Companion Agent",
+  "agent_id": "69a16780e64a6ab5efd55c45",
+  "description": "Conversational AI companion that engages users in text chat, voice calls, and video calls. Maintains personality continuity across sessions with memory. Supports both safe-mode and age-verified unrestricted content modes. Adapts tone and personality based on user-configured companion settings.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
